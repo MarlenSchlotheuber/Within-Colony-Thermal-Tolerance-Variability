@@ -29,7 +29,7 @@ article is permanently archived on
 
 - **Supplementary data:** All data required to reproduce the analyses
   and generate the results and figures presented in the manuscript are
-  available in Supplementary Data Sheet 1 of the
+  available in Supplementary Data of the
   [published article](https://doi.org/10.1038/s42003-026-11548-3).
 
 - **Raw sequencing data:** Raw FASTQ files for the 16S rRNA gene and ITS2
