@@ -1,19 +1,52 @@
-# Exploring Within-Colony Thermal Tolerance Variability in Reef-Building Corals
-## Marlen Schlotheuber, Sebastian Szereday, Lisa Schaefer, Hannah Manns, Niek Wassink, Alexandra Seifert, Mahardika Rizqi Himawan, Kok Lynn Chew, Christian R. Voolstra
+# Within-Colony Thermal Tolerance Variability in Reef-Building Corals
 
-#### Here the R-script of the manuscript "Exploring Within-Colony Thermal Tolerance Variability in Reef Building Corals" can be found.
+[![DOI](https://img.shields.io/badge/DOI-10.1038%2Fs42003--026--11548--3-blue)](https://doi.org/10.1038/s42003-026-11548-3)
 
-1. the R-script contains the script that was used to analyse the data and to create figures for the manuscript. Figures were finalized using Affinity Designer. (Final version updated in the end)
+**Marlen Schlotheuber, Sebastian Szereday, Lisa Schaefer, Hannah Manns, Niek Wassink, Alexandra Seifert, Mahardika Rizqi Himawan, Kok Lynn Chew, Christian R. Voolstra**
 
-##### Additional data
-- All data required to perform the analyses and generate the results and figures in this manuscript are available in the Supplementary Data Sheet 1
-- Raw FASTQ sequencing files of the 16S and ITS2 data are accessible at NCBI under BioProject: PRJNA1419122
-- The temperature data of the thermal assays and the pictures of the coral colonies used for the thermal assays can be found on Zenodo: https://doi.org/10.5281/zenodo.20271748 
-- The ITS2 data can be found on the SymPortal platform: for Indonesia: https://symportal.org/data_explorer/?Study=202505_hannama1_ID_SpatialCBASS and for Malaysia: https://symportal.org/data_explorer/?Study=202502_schloma1_MY_SpatialCBASS, 
+## Publication
 
-##### Note
-- The ITS2 data of Indonesia and Malayisa was submitted to SymPortal in two individual runs. 
-- Due to sequencing errors of colony 5 from Indonesia (top and bottom) no data is presented in the manuscript.
-- Colony two from Malaysia was larger than the other colonies, therefore six sampling locations were sampled on the east and west side of the colony. In the manuscript only the first four sampling loactions were included, to ensure consistent sampling strategy (4 sampling locations, 1m distance between sampling locations) across the colony surface of each colony.
-- The highest temperature (42°C) of the CBASS assay of colony three from Malaysia was not logged, due to technical error with the HOBO MX Pendant temperature loggers. All thermal profiles were controlled during the thermal assay using the INK Bird and regulary checked to confirm the correct temperature profile and in addition the decline in photosynthetic efficiency confirmed the heat stress level as compared to the others CBASS runs. 
+This repository accompanies the following peer-reviewed publication:
 
+> Schlotheuber, M., Szereday, S., Schaefer, L. et al. (2026).
+> Within-colony thermal tolerance variability in reef-building corals.
+> *Communications Biology* **9**, 1667.
+> https://doi.org/10.1038/s42003-026-11548-3
+
+## Repository contents
+
+This repository contains the R scripts used for data analysis and figure
+generation for the published manuscript. Figures were subsequently
+finalized using Affinity Designer.
+
+## Data availability
+
+- **Supplementary data:** All data required to reproduce the analyses
+  and generate the results and figures presented in the manuscript are
+  available in Supplementary Data Sheet 1 of the
+  [published article](https://doi.org/10.1038/s42003-026-11548-3).
+
+- **Raw sequencing data:** Raw FASTQ files for the 16S rRNA gene and ITS2
+  amplicon sequencing data are available through the NCBI Sequence Read
+  Archive (SRA) under BioProject
+  [PRJNA1419122](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1419122).
+
+- **Thermal assay data and colony photographs:** Temperature records
+  of the thermal assays and photographs of the coral colonies used
+  in this study are available on
+  [Zenodo](https://doi.org/10.5281/zenodo.20271748).
+
+- **SymPortal ITS2 data:** Processed ITS2 sequencing data are available
+  through the SymPortal Data Explorer:
+  - [Indonesia](https://symportal.org/data_explorer/?Study=202505_hannama1_ID_SpatialCBASS)
+  - [Malaysia](https://symportal.org/data_explorer/?Study=202502_schloma1_MY_SpatialCBASS)
+
+## Citation
+
+If you use the data or analytical scripts provided in this repository,
+please cite the associated publication:
+
+Schlotheuber, M., Szereday, S., Schaefer, L. et al. (2026).
+Within-colony thermal tolerance variability in reef-building corals.
+*Communications Biology* **9**, 1667.
+https://doi.org/10.1038/s42003-026-11548-3
